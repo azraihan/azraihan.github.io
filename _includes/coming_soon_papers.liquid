@@ -32,11 +32,18 @@
               <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a>
               {% if paper.arxiv %}
                 <a href="https://arxiv.org/abs/{{ paper.arxiv }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">arXiv</a>
+              {% else %}
+                <a class="award btn btn-sm z-depth-0" role="button" style="color: #e67e22; border-color: #e67e22;">arXiv: Coming Soon!</a>
               {% endif %}
             </div>
             <div class="abstract hidden">
               <p>{{ paper.abstract }}</p>
             </div>
+            {% unless paper.arxiv %}
+              <div class="award hidden">
+                <p>Coming Soon!</p>
+              </div>
+            {% endunless %}
           </div>
         </div>
       </li>
