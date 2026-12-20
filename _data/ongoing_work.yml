@@ -4,4 +4,5 @@
     I am studying how these choices decide which features an encoder actually learns.
     Objectives that reward agreement between augmented views prefer features that stay stable across views, whether or not those features are useful,
     and constraining the embedding distribution can harden that preference into a competition for a fixed variance budget, where a stable but task-irrelevant feature crowds out one the task needs.
-    Feature suppression is well documented in contrastive learning; I am asking when it extends to self-supervised learning more broadly, including objectives that use no negatives at all, and how to prevent it.
+    Feature suppression is well documented in contrastive learning; I am asking when it extends to self-supervised learning more broadly, including objectives that use no negatives at all, what it means for world models built on these representations, and how to prevent it.
+    <em style="display: block; margin-top: 1.5em;"><strong>Undergraduate thesis</strong>, supported by the <strong><a href="https://rise.buet.ac.bd/undergraduate-research.php" target="_blank" rel="noopener noreferrer" style="font-weight: bold;">RISE Undergraduate Research Grant, BUET</a></strong>.</em>
