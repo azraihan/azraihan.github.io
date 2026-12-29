@@ -41,6 +41,14 @@ cv:
 
     Publications:
       - title: >
+          MemPMI: Test-Time Auditing of World-Model Memory
+        date: "2027-02"
+        venue: "MultiRobust @ AAAI 2027"
+        summary: "<b>Abrar Zahin Raihan</b><sup>*</sup>, Aurchi Chowdhury<sup>*</sup>, <a href='https://scholar.google.com/citations?user=_9JYPbsAAAAJ' target='_blank'>Nazia Tasnim</a><br>
+          <em>In Proceedings of the <a href='https://robust-ai-2027.github.io/aaai27_workshop/' target='_blank'>Workshop on Multi-Objective and Multi-Task Optimization for Robust AI</a> at AAAI 2027</em><br>
+          <span style='color:#27ae60;font-weight:600;'>Accepted</span> · <u><b>Non-archival</b></u> · <u><b>Poster</b></u>"
+
+      - title: >
           Causal Localization of the English Pivot in LLaVA: Mechanistic VLM Analysis
           and Training-Free Multilingual Steering
         date: "2026-07"
@@ -78,13 +86,6 @@ cv:
 
       - title: >
           Not All in One View: Bringing Evidence Together for Training-Free Chart and Table Question Answering
-        date: "2026"
-        venue: "Under Review"
-        summary: "<b>Abrar Zahin Raihan</b><sup>*</sup>, Aurchi Chowdhury<sup>*</sup>, <a href='https://scholar.google.com/citations?user=_9JYPbsAAAAJ' target='_blank'>Nazia Tasnim</a><br>
-          <span style='color:#e67e22;font-weight:600;'>Under Review</span>"
-
-      - title: >
-          MemPMI: Test-Time Auditing of World-Model Memory
         date: "2026"
         venue: "Under Review"
         summary: "<b>Abrar Zahin Raihan</b><sup>*</sup>, Aurchi Chowdhury<sup>*</sup>, <a href='https://scholar.google.com/citations?user=_9JYPbsAAAAJ' target='_blank'>Nazia Tasnim</a><br>

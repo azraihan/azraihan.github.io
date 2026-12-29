@@ -361,6 +361,8 @@ filtered_bibtex_keywords:
     altmetric,
     annotation,
     arxiv,
+    arxiv_soon,
+    planned,
     award,
     award_name,
     bibtex_show,

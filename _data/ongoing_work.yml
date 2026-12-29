@@ -1,4 +1,6 @@
 # Short problem descriptions shown under "Ongoing Work" on the About page (no titles; work in progress).
+- bib_key: raihan2027mempmi
+
 - description: >-
     Self-supervised methods avoid representation collapse in different ways: contrastive methods push each image away from others, VICReg regularizes the covariance of the embeddings, and LeJEPA constrains them to an isotropic Gaussian.
     I am studying how these choices decide which features an encoder actually learns.

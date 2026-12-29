@@ -1,0 +1,42 @@
+<!-- Ongoing Work list from _data/ongoing_work.yml; used on the About and Publications pages -->
+<style>
+.az-ongoing-desc { margin: 0; font-size: 0.95rem; line-height: 1.6; color: #555; }
+[data-theme="dark"] .az-ongoing-desc { color: #bbb; }
+.az-ongoing-pub .az-planned { display: block !important; }
+/* Ongoing Work: the planned submission is the highlight; the workshop acceptance is muted */
+.az-planned-btn, .az-planned-btn:hover { color: #8e44ad !important; border-color: #8e44ad !important; }
+[data-theme="dark"] .az-planned-btn, [data-theme="dark"] .az-planned-btn:hover { color: #c39bd3 !important; border-color: #c39bd3 !important; }
+.az-ongoing-pub .periodical, .az-ongoing-pub .periodical * { color: #999 !important; font-size: 0.85rem; }
+.az-ongoing-pub .periodical a, .az-ongoing-pub .periodical a * { color: var(--global-theme-color) !important; opacity: 0.6; border-bottom: none !important; text-decoration: none !important; }
+.az-ongoing-pub .periodical a:hover { opacity: 0.85; text-decoration: underline !important; }
+.az-ongoing-pub .periodical u, .az-ongoing-pub .periodical b { text-decoration: none; font-weight: normal; }
+.az-ongoing-pub abbr.badge { font-size: 0 !important; }
+.az-ongoing-pub abbr.badge::after { content: "In Progress"; font-size: 0.75rem; }
+.az-planned-btn strong, .az-planned-note strong { color: inherit !important; }
+.az-planned-note { display: none; }
+.az-planned-note.open { display: block; }
+.az-planned-note p { margin: 0.5rem 0 0; padding: 0.5rem 0.75rem; border: 1px dashed #8e44ad; border-radius: 5px; font-size: 0.9rem; }
+[data-theme="dark"] .az-planned-note p { border-color: #c39bd3; }
+</style>
+<div class="publications">
+  <ol class="bibliography">
+    {% for work in site.data.ongoing_work %}
+      {% if work.bib_key %}
+      </ol>
+      <div class="az-ongoing-pub">{% bibliography --group_by none --query @*[key={{ work.bib_key }}]* %}</div>
+      <ol class="bibliography">
+      {% continue %}
+      {% endif %}
+      <li>
+        <div class="row">
+          <div class="col col-sm-2 abbr">
+            <abbr class="badge rounded w-100">In Progress</abbr>
+          </div>
+          <div class="col-sm-8">
+            <p class="az-ongoing-desc">{{ work.description }}</p>
+          </div>
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+</div>

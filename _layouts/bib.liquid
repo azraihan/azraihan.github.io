@@ -202,6 +202,8 @@
       {% endif %}
       {% if entry.arxiv %}
         <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button">arXiv</a>
+      {% elsif entry.arxiv_soon %}
+        <a class="award btn btn-sm z-depth-0" role="button" style="color: #e67e22; border-color: #e67e22;">arXiv: Coming Soon!</a>
       {% endif %}
       {% if entry.hal %}
         <a href="https://hal.science/{{ entry.hal }}" class="btn btn-sm z-depth-0" role="button">HAL</a>
@@ -265,6 +267,15 @@
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
       {% endif %}
     </div>
+    {% if entry.planned %}
+      <!-- Planned-submission toggle (shown only in Ongoing Work on the About page) -->
+      <div class="az-planned" style="display: none;">
+        <div class="links">
+          <a class="btn btn-sm z-depth-0 az-planned-btn" role="button" onclick="this.parentNode.nextElementSibling.classList.toggle('open')">{{ entry.planned }}</a>
+        </div>
+        <div class="az-planned-note"><p>{{ entry.planned }}</p></div>
+      </div>
+    {% endif %}
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}
       {% if entry.altmetric and entry.altmetric != 'false' %}
@@ -366,6 +377,12 @@
           {% endif %}
         </div>
       {% endif %}
+    {% endif %}
+
+    {% if entry.arxiv_soon and entry.arxiv == nil %}
+      <div class="award hidden">
+        <p>Coming Soon!</p>
+      </div>
     {% endif %}
 
     {% if entry.award %}

@@ -35,6 +35,11 @@ h2.bibliography {
 {% include coming_soon_papers.liquid %}
 {% endif %}
 
+{% if site.data.ongoing_work.size > 0 %}
+<h2 class="bibliography">Ongoing Work</h2>
+{% include ongoing_work.liquid %}
+{% endif %}
+
 {% bibliography %}
 
 </div>
